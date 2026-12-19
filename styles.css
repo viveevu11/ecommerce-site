@@ -228,6 +228,7 @@ FEATURES
 
 .books {
   display: flex;
+  flex-wrap: wrap;
 }
 
 .book {
@@ -256,4 +257,14 @@ FEATURES
   text-decoration: line-through;
   padding-right: 6px;
   color: #bfbfbf;
+}
+
+/* 
+
+RECENT
+
+*/
+
+#recent {
+  padding-top: 8vw;
 }
