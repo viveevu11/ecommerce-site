@@ -284,3 +284,36 @@ EXPLORE
   flex-direction: column;
   align-items: center;
 }
+
+/* 
+
+FOOTER
+
+*/
+
+footer {
+  background-color: #242424;
+}
+
+.footer__logo {
+  width: 160px;
+  filter: grayscale(1) invert(1);
+  margin-bottom: 8px;
+}
+
+.footer__logo--img {
+  display: flex;
+}
+
+.footer__list {
+  margin-bottom: 20px;
+}
+
+.footer__link,
+.footer__copyright {
+  color: #ffffff;
+}
+
+.footer__link {
+  padding: 0 8px;
+}
