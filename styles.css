@@ -141,6 +141,69 @@ li {
   text-decoration: none;
 }
 
+.menu__backdrop {
+  position: absolute;
+  background-color: #242424;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 300ms ease;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.menu--open .menu__backdrop {
+  display: flex;
+  visibility: visible;
+  opacity: 1;
+}
+
+.menu__links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menu__link {
+  position: relative;
+  font-size: 40px;
+  color: white;
+}
+
+.menu__link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: currentColor;
+  transform: translateX(-50%);
+  transition: width 300ms ease;
+}
+
+.menu__link:hover {
+  text-decoration: none;
+}
+
+.menu__link:hover::after {
+  width: 100%;
+}
+
+.menu__list {
+  padding: 32px 0;
+}
+
+.btn__menu--close {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  padding: 8px;
+  color: white;
+}
+
 .purple {
   color: #7342d6;
 }
@@ -411,4 +474,26 @@ footer {
 
 .footer__link:hover::after {
   width: 76%;
+}
+
+/* 
+
+MEDIA QUERIES
+
+*/
+
+/* 
+
+PHONES
+
+*/
+
+@media(max-width: 550px) {
+  .nav__links {
+    display: none;
+  }
+
+  .btn__menu {
+    display: block;
+  }
 }
