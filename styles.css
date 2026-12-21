@@ -11,6 +11,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-y: scroll;
 }
 
 body {
@@ -95,6 +96,7 @@ li {
 }
 
 .btn__menu {
+  display: none;
   background-color: transparent;
   font-size: 40px;
   text-align: center;
@@ -158,6 +160,11 @@ li {
   display: flex;
   visibility: visible;
   opacity: 1;
+}
+
+.menu--open {
+  max-height: 100vh;
+  overflow-y: hidden;
 }
 
 .menu__links {
@@ -484,6 +491,34 @@ MEDIA QUERIES
 
 /* 
 
+TABLETS
+
+*/
+
+@media(max-width: 768px) {
+  h1 {
+    font-size: 40px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  button {
+    font-size: 18px;
+  }
+
+  .header__description {
+    padding: 0 24px;
+  }
+
+  .book {
+    width: 50%;
+  }
+}
+
+/* 
+
 PHONES
 
 */
@@ -495,5 +530,13 @@ PHONES
 
   .btn__menu {
     display: block;
+  }
+
+  .highlight {
+    width: 100%;
+  }
+
+  .highlight:not(:last-child) {
+    margin-bottom: 24px;
   }
 }
